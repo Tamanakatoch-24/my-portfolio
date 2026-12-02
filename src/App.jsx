@@ -11,6 +11,16 @@ const skills = [
 
 const projects = [
   {
+    title: 'Aurelle',
+    category: 'Full Stack E-Commerce Website',
+    description:
+      'A premium e-commerce platform featuring customer authentication, product browsing, wishlist, shopping cart, demo payments, order tracking, inventory management and an advanced admin analytics dashboard.',
+    tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Recharts'],
+    image: '/images/aurelle-home.png',
+    live: 'https://aurelle-xi-one.vercel.app/',
+    github: "https://github.com/Tamanakatoch-24/aurelle",
+  },
+  {
     title: 'Urban Plate',
     category: 'Full Stack Restaurant Website',
     description:
